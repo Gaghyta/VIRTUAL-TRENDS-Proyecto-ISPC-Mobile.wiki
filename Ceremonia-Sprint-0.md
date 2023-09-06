@@ -87,6 +87,6 @@ Se reunen los integrantes para leer el documento de Evidencia de Aprendizaje. Se
 Se gestiona las condiciones de la retrospective. 
 
  ## Retrospective meeting
-### Con el objetivo de documentar que funcionó y que no durante el desarrollo el Sprint 0, el equipo de trabajo adjunta un link donde se podrá visualizar un tablero que resume los puntos centrales:
+ Con el objetivo de documentar que funcionó y que no durante el desarrollo el Sprint 0, el equipo de trabajo adjunta un link donde se podrá visualizar un tablero que resume los puntos centrales:
 https://ideaboardz.com/for/Sprint%200/5052300
 
