@@ -1,5 +1,8 @@
  ## Planning meeting
 
+## Retrospective meeting
+Con el objetivo de documentar que funcionó y que no durante el desarrollo el Sprint 0, el equipo de trabajo adjunta un link donde se podrá visualizar un tablero que resume los puntos centrales:
+https://ideaboardz.com/for/Sprint%200/5052300
 
 ## Dailies
 ## DIA 1
@@ -47,6 +50,3 @@ Se sube el documento de requerimientos. Se revisan las pantallas nuevas para mob
 Se comparten las consideraciones para la organización y el trabajo colaborativo
 Se determina cómo se trabajarán los nuevos requerimientos, historias de usuario y registro
 
-## Retrospective meeting
-Con el objetivo de documentar que funcionó y que no durante el desarrollo el Sprint 0, el equipo de trabajo adjunta un link donde se podrá visualizar un tablero que resume los puntos centrales:
-## https://ideaboardz.com/for/Sprint%200/5052300 ##
