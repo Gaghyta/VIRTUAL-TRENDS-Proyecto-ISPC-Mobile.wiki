@@ -1,3 +1,7 @@
+ ## Planning meeting
+
+
+## Dailies
 ## DIA 1
 Se realiza grupo de whatsapp
 Se comparte link del repositorio previo
@@ -42,3 +46,5 @@ HACER DIVISIÓN DE TAREAS SOBRE A PARTIR DE LAS US
 Se sube el documento de requerimientos. Se revisan las pantallas nuevas para mobile.
 Se comparten las consideraciones para la organización y el trabajo colaborativo
 Se determina cómo se trabajarán los nuevos requerimientos, historias de usuario y registro
+
+## Retrospective meeting
