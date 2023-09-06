@@ -1,7 +1,43 @@
  ## Planning meeting
 
+Reunión meet dia 1/9/2023
+
+Asistentes ,Jonatan Acuña, Aisha Amaya, Osorio Duarte Cintia,  Antonini Carla, Meneses Julián y Ponce,  Dalma Florencia. 
+Pendiente
+
+Organizar la wiki por sprint con las ceremonias, teniendo en cuenta las charlas de whatsapp como dailies no solo los meet.
+
+Project backlog
+Se hablo de hacer  turnero para el scanner para el  avatar virtual 
+El turnero será para el scanner del cuerpo del usuario, para obtener sus medidas exactas de esta forma podrá tener su avatar de ahí realizar pedidos-
+El turnero mostrara franja horaria del demo una solamente para que sea funcional. 
+
+Se compartió paginas de youtube para dar un ejemplo del scanner de avatar 
+figma
+
+https://www.figma.com/file/WD7doXf6ZDKkadCCuAmOzs/REFERENCIAS-SISTEMA-VIRTUALTRENDS?type=design&node-id=0-1&mode=design&t=F4uRpuihxQyxrkfE-0
+
+Material de git compartido
+https://www.educative.io/answers/how-to-delete-remote-branches-in-git 
+
+Usaremos un documento de google donde pondremos los nuevos requerimientos e historias de usuarios que luego iran en el backlog, cada uno tendra acceso para poder contribuir con algunos requerimientos poniendo su nombre asi no hay confusiones.
+
+Compromiso de daylies
+
+No pushear a main
+Vamos hacer ramas grupales por sprint para trabajar comunitariamente
+Ramas por sprint 
+Ramas auxiliares cuando estamos inseguros o merge a dev usemos ramas auxiliares
+No bajar al local las ramas de los compañeros,solo la personal y la grupal.
+Usar git restore cuando queremos los ultimos cambios volver a lo ultimo comiqueado hecho.
+
+4 commit lo ideal para ser mas parejo entre todos por sprint 
+
+
 ## Dailies
+
 ## DIA 1
+
 Se realiza grupo de whatsapp
 Se comparte link del repositorio previo
 
