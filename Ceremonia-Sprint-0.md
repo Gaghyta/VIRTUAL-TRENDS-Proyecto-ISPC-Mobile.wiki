@@ -82,6 +82,10 @@ Se sube el documento de requerimientos. Se revisan las pantallas nuevas para mob
 Se comparten las consideraciones para la organización y el trabajo colaborativo
 Se determina cómo se trabajarán los nuevos requerimientos, historias de usuario y registro
 
+# DIA 10
+Se reunen los integrantes para leer el documento de Evidencia de Aprendizaje. Se reúne el trabajo colaborativo en un único documento en Drive.
+Se gestiona las condiciones de la retrospective. 
+
  ## Retrospective meeting
 ### Con el objetivo de documentar que funcionó y que no durante el desarrollo el Sprint 0, el equipo de trabajo adjunta un link donde se podrá visualizar un tablero que resume los puntos centrales:
 https://ideaboardz.com/for/Sprint%200/5052300
