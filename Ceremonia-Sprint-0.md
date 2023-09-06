@@ -49,4 +49,4 @@ Se determina cómo se trabajarán los nuevos requerimientos, historias de usuari
 
 ## Retrospective meeting
 Con el objetivo de documentar que funcionó y que no durante el desarrollo el Sprint 0, el equipo de trabajo adjunta un link donde se podrá visualizar un tablero que resume los puntos centrales:
-https://ideaboardz.com/for/Sprint%200/5052300
+## https://ideaboardz.com/for/Sprint%200/5052300 ##
