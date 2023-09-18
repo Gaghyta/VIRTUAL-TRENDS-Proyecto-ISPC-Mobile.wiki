@@ -1,13 +1,15 @@
 ## Planning meeting
 
+
 Planning Meeting Sprint 1
+
 Dia 17 -9-2023
+
 Asistieron 
+
 Julián Meneses, Jonatan Acuña ,Agos Fiore ,Cintia Osorio Duarte, Dalma. 
 
-Se hablo sobre lo pedido en este sprint 1
--
-
+Hablamos sobre:
 -El modelo relacional * preguntar si hay que actualizarlo 
 Sobre el diagrama de clases caso de uso 
 
