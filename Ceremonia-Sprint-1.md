@@ -25,5 +25,5 @@ Se hablara lo restante por el grupo de WhatsApp.
 
 
 ## Dailies
-17-9-2023 Se realiza el meet sobre el Planning del Sprint 1. Se toma conocimiento de la baja de un integrante del grupo comunicado por el grupo de Whatsapp.
+17-9-2023 Se realiza el meet sobre el Planning del Sprint 1. Se toma conocimiento de la baja de un integrante del grupo comunicado por  Whatsapp.
  ## Retrospective meeting
