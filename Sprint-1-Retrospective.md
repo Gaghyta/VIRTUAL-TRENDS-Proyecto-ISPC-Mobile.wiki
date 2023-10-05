@@ -1,4 +1,4 @@
-Luego del desarrollo del sprint 1, en el que se presentaron numerosos problemas a resolver de último minuto se decidió, a los fines de evitar ciertos problemas, reforzar el recuerdo de las normas previas  así como otras nuevas que adjuntamos a continuación:
+Luego del desarrollo del sprint 1, en el que se presentaron numerosos problemas a resolver de último minuto se decidió, a los fines de evitar ciertos problemas y de no cargar su resolución a una sola persona, decidimos reforzar, por un lado el recuerdo de normas previas sobre el flow,  así como  incorporar a este otras reglas nuevas que adjuntamos a continuación y que pretenden organizar el trabajo, y estipular comunicaciones y formas de operar obligatorias para un buen trabajo colaborativo:
 
 
 ![image](https://github.com/Gaghyta/VIRTUAL-TRENDS-Proyecto-ISPC-Mobile/assets/63260839/2642c987-731e-4f99-8ebf-ce4d6737a557)
