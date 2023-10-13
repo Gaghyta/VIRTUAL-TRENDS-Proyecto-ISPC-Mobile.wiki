@@ -4,11 +4,11 @@
 
 ## Dailies
 
-# DÍA 1
+### # DÍA 1
 * Se creó la rama grupal devSprint2 para este nuevo sprint
 * A partir de la rama grupal, se crearon las ramas individuales
 
 # DÍA 2
-*Se repartieron las tareas sobre la lógica de la parte de cuenta 
+* Se repartieron las tareas sobre la lógica de la parte de cuenta 
 
  ## Retrospective meeting
