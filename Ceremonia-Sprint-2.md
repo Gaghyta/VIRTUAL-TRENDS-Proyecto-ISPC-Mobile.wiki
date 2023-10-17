@@ -11,4 +11,24 @@
 ### DÍA 2
 * Se repartieron las tareas sobre la lógica de la parte de cuenta 
 
+### DÍA 3
+
+Se decide iniciar con el código de la base de datos
+
+### DÍA 4
+
+Se sube el código pero se verifican muchos inconvenientes con el mismo por problemas de algunos integrantes para emular
+
+### DÍA 5
+
+Se sube nuevo código funcional para la parte de usuarios con respecto a la creación de una cuenta.
+Se agregan validaciones en la bd para que se tme si el usuario ya esté registrado y se le avisa al usuario
+
+### DÍA 6
+
+Se charla y se revisa la asignación de tareas ante los problemas técnicos presentados. 
+Desde la parte de diseño se realizan pantallas correspondientes al dashboard e ingreso para administrador en la rama Ca_Pantallas_Administracion que tendrán que tomar algunos integrantes y pasar a Android.
+
+
+
  ## Retrospective meeting
