@@ -30,5 +30,20 @@ Se charla y se revisa la asignación de tareas ante los problemas técnicos pres
 Desde la parte de diseño se realizan pantallas correspondientes al dashboard e ingreso para administrador en la rama Ca_Pantallas_Administracion que tendrán que tomar algunos integrantes y pasar a Android.
 
 
+### DÍA 7
+Se redistribuyen tareas. Se inicia con código de Admin. Se verifican las pantallas necesarias, se diseñan las pantallas en figma y se dan como tarea de pasaje a Android a los diferentes integrantes
+
+# DIA 8
+Comunicación entre integrantes para código de AMIN. Se reaizan y suben las pantallas.
+Reunión para ver tema de diagramas faltantes. 
+
+#DIA 9
+Se suben los diagramas. Se sube el código de Admin.
+
+
+#DIA 10
+Se depura el código se hacen ajustes en todas las pantallas y se comienza con la depuración del módulo de administrador.
+Se comienza con el código del turnero.
+
 
  ## Retrospective meeting
