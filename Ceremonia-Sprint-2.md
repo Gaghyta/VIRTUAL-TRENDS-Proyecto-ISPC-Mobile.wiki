@@ -2,6 +2,9 @@
 #### DÍA 1
 * Se repasaron las reglas agregadas en la última reunión: El último integrante en realizar un push debe hacerse responsable si ocurrieran conflictos; en caso de no estar seguro, no hacer push a la rama grupal; emular siempre el proyecto antes de agregarlo a la rama grupal; no realizar comits el último día del sprint a fin de evitar problemas en git/github; si hace falta pedir ayuda para resolver un actividad, hacerlo con anticipación y no el último día; demostrar mayor compromiso con el proyecto. 
 
+#### DÍA 2
+* En la reunión se reasignaron las tareas, se fijaron días de entrega para las mismas y se debatió sobre los recursos a utilizar para realizar el video final de la aplicación móvil. 
+
 ## Dailies
 
 ###  DÍA 1
