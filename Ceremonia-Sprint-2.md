@@ -37,11 +37,11 @@ Se redistribuyen tareas. Se inicia con código de Admin. Se verifican las pantal
 Comunicación entre integrantes para código de AMIN. Se reaizan y suben las pantallas.
 Reunión para ver tema de diagramas faltantes. 
 
-###DIA 9
+### DIA 9
 Se suben los diagramas. Se sube el código de Admin.
 
 
-###DIA 10
+### DIA 10
 Se depura el código se hacen ajustes en todas las pantallas y se comienza con la depuración del módulo de administrador.
 Se comienza con el código del turnero.
 
