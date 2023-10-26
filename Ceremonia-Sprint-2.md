@@ -45,5 +45,7 @@ Se suben los diagramas. Se sube el código de Admin.
 Se depura el código se hacen ajustes en todas las pantallas y se comienza con la depuración del módulo de administrador.
 Se comienza con el código del turnero.
 
+### DIA 1
+Se realizan cambios en las pantallas del turnero, se finaliza correctamente la creación del turnero
 
  ## Retrospective meeting
