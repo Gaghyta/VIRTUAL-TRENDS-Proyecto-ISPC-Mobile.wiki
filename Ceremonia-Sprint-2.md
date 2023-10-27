@@ -49,9 +49,11 @@ Se depura el código se hacen ajustes en todas las pantallas y se comienza con l
 Se comienza con el código del turnero.
 
 ### DIA 11
-Se realizan cambios en las pantallas del turnero, se finaliza correctamente la creación del turnero.
+    Se realizan cambios en las pantallas del turnero, se finaliza correctamente la creación del turnero.
 
 ### DIA 12
 26-10-2023
-Se completan cambios en las pantallas de Horarios-CO.
- ## Retrospective meeting
+   
+Se completan cambios en las pantallas de Horarios asignados(Cintia Osorio Duarte).
+ 
+## Retrospective meeting
