@@ -59,9 +59,10 @@ Se completa la lógica del login
    
 * Se completan cambios en las pantallas de Horarios asignados(Cintia Osorio Duarte).
 * Se completan cambios en pantallas asignadas (Ponce Dalma Florencia del Valle).
+
 ### DIA 14
 27-10-2023
 
-
+* Se Agrega hint en activities (Ponce Dalma Florencia del Valle).
  
 ## Retrospective meeting
