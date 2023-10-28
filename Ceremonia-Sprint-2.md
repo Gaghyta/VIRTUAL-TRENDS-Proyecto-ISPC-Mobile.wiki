@@ -64,6 +64,7 @@ Se completa la lógica del login
 
 ### DIA 14
 27-10-2023
+
 * Se finaliza el diseño y lógica del menú hamburguesa, así como se lo duplica a las correspondientes pantallas (Julián Meneses)
 * Se Agrega hint en activities (Ponce Dalma Florencia del Valle).
 * Se agrega lo requerido para Testing correspondiente al Sprint2.(Cintia Osorio Duarte)
