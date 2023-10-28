@@ -5,11 +5,12 @@
 
 **[https://docs.google.com/document/d/1f_7QrAJw1sPZ-C9ADDwx8dRBLswkatsTi7OBLGMq170/edit](https://docs.google.com/document/d/1f_7QrAJw1sPZ-C9ADDwx8dRBLswkatsTi7OBLGMq170/edit)**
 
+## TESTING Aplicación de conocimientos de accesibilidad y uso de Selenium como herramienta: 
 
-TESTING: 
-1 - Video donde muestren de manera rápida (1 minuto) como aplicaron Accesibilidad en su proyecto 
-2 - Automatización con Selenium IDE.
+* 1 - Video donde muestren de manera rápida (1 minuto) como aplicaron Accesibilidad en su proyecto 
 
-Adjunto Archivos al siguiente enlace:
+* 2 - Automatización con Selenium IDE.
 
-[https://drive.google.com/drive/folders/1Oamvfb5_79pT_Nl5bcq5Gxeej5mMKmUx?usp=sharing](https://drive.google.com/drive/folders/1Oamvfb5_79pT_Nl5bcq5Gxeej5mMKmUx?usp=sharing)
+### ## Adjunto Archivos al siguiente enlace:
+
+**[https://drive.google.com/drive/folders/1Oamvfb5_79pT_Nl5bcq5Gxeej5mMKmUx?usp=sharing](https://drive.google.com/drive/folders/1Oamvfb5_79pT_Nl5bcq5Gxeej5mMKmUx?usp=sharing)
