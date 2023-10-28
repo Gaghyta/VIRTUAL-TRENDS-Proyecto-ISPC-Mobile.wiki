@@ -59,10 +59,12 @@ Se completa la lógica del login
    
 * Se completan cambios en las pantallas de Horarios asignados(Cintia Osorio Duarte).
 * Se completan cambios en pantallas asignadas (Ponce Dalma Florencia del Valle).
+* Se completa la lógica para editar datos del usuario cliente en la pantalla Editar Perfil (Julián Meneses)
+* Se completa la lógica para eliminar la cuenta del usuario cliente en la pantalla Editar Perfil (Julián Meneses)
 
 ### DIA 14
 27-10-2023
-
+* Se finaliza el diseño y lógica del menú hamburguesa, así como se lo duplica a las correspondientes pantallas (Julián Meneses)
 * Se Agrega hint en activities (Ponce Dalma Florencia del Valle).
 * Se agrega lo requerido para Testing correspondiente al Sprint2.(Cintia Osorio Duarte)
  
