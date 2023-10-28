@@ -64,5 +64,6 @@ Se completa la lógica del login
 27-10-2023
 
 * Se Agrega hint en activities (Ponce Dalma Florencia del Valle).
+* Se agrega lo requerido para Testing correspondiente al Sprint2.(Cintia Osorio Duarte)
  
 ## Retrospective meeting
