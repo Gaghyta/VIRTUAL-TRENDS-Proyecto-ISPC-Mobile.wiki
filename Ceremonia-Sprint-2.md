@@ -70,8 +70,10 @@ Se completa la lógica del login
 * Se agrega lo requerido para Testing correspondiente al Sprint2.(Cintia Osorio Duarte)
 ### DIA 15
 28-10-2023
+
 Generales 
-La Scrum informa errores en el código al emular la aplicación  y su posterior corrección. 
+
+La Scrum informa en el grupo de WhatsApp , errores en el código al emular la aplicación  y su posterior corrección. 
 Se realiza el meet la creación del video explicativo requerido por el sprint, donde se explica la participación de cada miembro de acuerdo a la tarea asignada. 
 
 ### DIA 16
