@@ -74,10 +74,11 @@ Se completa la lógica del login
 Generales 
 
 La Scrum informa en el grupo de WhatsApp , errores en el código al emular la aplicación  y su posterior corrección. 
+
 Se realiza el meet la creación del video explicativo requerido por el sprint, donde se explica la participación de cada miembro de acuerdo a la tarea asignada. 
 
 ### DIA 16
-Agregue diagrama relacional y scripts SQL (Jonatan Acuña)
+Agregue diagrama relacional y scripts SQL (Jonatan Acuña).
 
  
 ## Retrospective meeting
