@@ -68,5 +68,11 @@ Se completa la lógica del login
 * Se finaliza el diseño y lógica del menú hamburguesa, así como se lo duplica a las correspondientes pantallas (Julián Meneses)
 * Se Agrega hint en activities (Ponce Dalma Florencia del Valle).
 * Se agrega lo requerido para Testing correspondiente al Sprint2.(Cintia Osorio Duarte)
+### DIA 15
+28-10-2023
+Generales 
+La Scrum informa errores en el código al emular la aplicación  y su posterior corrección. 
+Se realiza el meet la creación del video explicativo requerido por el sprint, donde se explica la participación de cada miembro de acuerdo a la tarea asignada. 
+
  
 ## Retrospective meeting
