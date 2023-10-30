@@ -9,6 +9,9 @@ https://github.com/Gaghyta/VIRTUAL-TRENDS-Proyecto-ISPC-Mobile/assets/63260839/a
 
 https://drive.google.com/file/d/1JWJYpFbVoboI-WPlYWf3e3ZmdJFfkOBg/view?usp=sharing
 
+## Presentación Final en YouTube
+
+https://youtu.be/oSj62rfC_34
 
 
 ## Link al video del modulo administrador de la app
