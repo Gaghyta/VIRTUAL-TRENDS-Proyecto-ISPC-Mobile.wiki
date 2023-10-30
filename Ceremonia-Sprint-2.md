@@ -80,6 +80,6 @@ Se realiza el meet la creación del video explicativo requerido por el sprint, d
 ### DIA 16
 Agregue diagrama relacional y scripts SQL (Jonatan Acuña).
 agregue diagrama de clases (Aisha Amaya)
-
+Se agregar enlace a zip (Ponce Dalma Florencia del Valle) 
  
 ## Retrospective meeting
