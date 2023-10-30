@@ -78,8 +78,8 @@ La Scrum informa en el grupo de WhatsApp , errores en el código al emular la ap
 Se realiza el meet la creación del video explicativo requerido por el sprint, donde se explica la participación de cada miembro de acuerdo a la tarea asignada. 
 
 ### DIA 16
-Agregue diagrama relacional y scripts SQL (Jonatan Acuña).
-agregue diagrama de clases (Aisha Amaya)
-Se agregar enlace a zip (Ponce Dalma Florencia del Valle) 
+* Agregue diagrama relacional y scripts SQL (Jonatan Acuña).
+* agregue diagrama de clases (Aisha Amaya)
+* Se agregar enlace a zip (Ponce Dalma Florencia del Valle) 
  
 ## Retrospective meeting
